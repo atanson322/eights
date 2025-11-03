@@ -1,0 +1,19 @@
+# Exclude all zip files
+*.zip
+*.txt   
+--- IGNORE ---
+
+# Common Java build artifacts (optional)
+*.class
+# *.jar  # Allow JAR files for distribution
+*.war
+*.ear
+
+# IDE files (optional)
+.vscode/
+*.iml
+.idea/
+
+# OS generated files (optional)
+.DS_Store
+Thumbs.db
